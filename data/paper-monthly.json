@@ -32,6 +32,24 @@
     "why": "STOP"
    },
    "net": -21882.17
+  },
+  {
+   "month": "2026-12",
+   "entry": "2026-12-01",
+   "expiry": "2026-12-29",
+   "spot": null,
+   "W": null,
+   "ceK": null,
+   "peK": null,
+   "ceIn": null,
+   "peIn": null,
+   "credit": null,
+   "stopAt": null,
+   "status": "waiting",
+   "trigger": null,
+   "last": null,
+   "exit": null,
+   "net": null
   }
  ]
 }
