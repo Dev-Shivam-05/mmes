@@ -1,8 +1,8 @@
 {
- "date": "2026-11-23",
+ "date": "2026-12-01",
  "where": "github",
- "status": "done",
- "startedAt": "2026-11-23 06:40:57",
- "updatedAt": "2026-11-23 15:15:50",
- "note": "v3: STOP; 361 of 361 snapshots, 0 carried forward"
+ "status": "started",
+ "startedAt": "2026-12-01 06:40:50",
+ "updatedAt": "2026-12-01 06:40:50",
+ "note": "GitHub runner started"
 }
