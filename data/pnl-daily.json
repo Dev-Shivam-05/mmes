@@ -2,12 +2,12 @@
  "start": "2026-11-02",
  "asOf": "2026-12-01",
  "summary": {
-  "net": -35108.62,
+  "net": -35141.12,
   "realized": -33858.5,
   "charges": 795.12,
-  "slippage": 455.0,
+  "slippage": 487.5,
   "openMtm": 0.0,
-  "thisMonth": 95.28,
+  "thisMonth": 62.78,
   "bestDay": {
    "date": "2026-11-06",
    "pnl": 8183.58
@@ -458,13 +458,13 @@
   {
    "date": "2026-12-01",
    "nifty": {
-    "close": null,
-    "chg": null
+    "close": 25893.25,
+    "chg": -257.3
    },
    "monthly": {
-    "event": "none",
-    "pnl": 0.0,
-    "value": null
+    "event": "entry",
+    "pnl": -32.5,
+    "value": 253.55
    },
    "weekly": {
     "v3": {
@@ -476,10 +476,11 @@
      "event": "stop"
     }
    },
-   "total": 95.28,
-   "cum": -35108.62,
-   "open": 0,
+   "total": 62.78,
+   "cum": -35141.12,
+   "open": 1,
    "events": [
+    "Monthly: sold NIFTY 29 Dec 2026 26700 CE @ 155.50 + NIFTY 29 Dec 2026 25100 PE @ 98.05, credit 253.55, stop at CE + PE 507.10",
     "Weekly LEG-20: sold 26050 CE @ 39.15 + 25900 PE @ 41.95, CE out at 09:30, PE out at 10:32 (BOTH STOP), net -₹4,372.70 (NSE snapshot)",
     "Weekly v3: sold 26050 CE @ 39.15 + 25900 PE @ 41.95, both out at 15:15 (SQ1515), net +₹4,467.98 (NSE snapshot)"
    ]
@@ -671,6 +672,37 @@
    "slippage": 65.0,
    "net": -4372.7,
    "mtm": null
+  },
+  {
+   "id": "monthly-2026-12",
+   "strategy": "monthly",
+   "entry": "2026-12-01",
+   "exit": null,
+   "status": "open",
+   "source": "NSE bhavcopy close",
+   "legs": [
+    {
+     "contract": "NIFTY 29 Dec 2026 26700 CE",
+     "qty": 65,
+     "sell": 155.5,
+     "buy": null,
+     "pnl": null,
+     "charges": null
+    },
+    {
+     "contract": "NIFTY 29 Dec 2026 25100 PE",
+     "qty": 65,
+     "sell": 98.05,
+     "buy": null,
+     "pnl": null,
+     "charges": null
+    }
+   ],
+   "realized": null,
+   "charges": null,
+   "slippage": 32.5,
+   "net": null,
+   "mtm": 0.0
   },
   {
    "id": "v3-2026-12-01",
