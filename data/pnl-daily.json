@@ -2,12 +2,12 @@
  "start": "2026-11-02",
  "asOf": "2026-12-08",
  "summary": {
-  "net": -39272.48,
+  "net": -38976.73,
   "realized": -42656.25,
   "charges": 1006.98,
   "slippage": 617.5,
-  "openMtm": 5008.25,
-  "thisMonth": -4068.58,
+  "openMtm": 5304.0,
+  "thisMonth": -3772.83,
   "bestDay": {
    "date": "2026-11-06",
    "pnl": 8183.58
@@ -573,8 +573,8 @@
    },
    "monthly": {
     "event": "hold",
-    "pnl": 0.0,
-    "value": null
+    "pnl": 295.75,
+    "value": 171.95
    },
    "weekly": {
     "v3": {
@@ -586,13 +586,12 @@
      "event": "stop"
     }
    },
-   "total": -9139.61,
-   "cum": -39272.48,
+   "total": -8843.86,
+   "cum": -38976.73,
    "open": 1,
    "events": [
     "Weekly LEG-20: sold 26000 CE @ 34.25 + 25850 PE @ 28.20, CE out at 10:17, PE out at 15:15 (CE STOP), net -₹2,425.48 (NSE snapshot)",
-    "Weekly v3: sold 26000 CE @ 34.25 + 25850 PE @ 28.20, both out at 10:27 (STOP), net -₹6,714.13 (NSE snapshot)",
-    "Monthly: no bhavcopy for this day yet; its MTM change lands with the next daily job"
+    "Weekly v3: sold 26000 CE @ 34.25 + 25850 PE @ 28.20, both out at 10:27 (STOP), net -₹6,714.13 (NSE snapshot)"
    ]
   }
  ],
@@ -812,7 +811,7 @@
    "charges": null,
    "slippage": 32.5,
    "net": null,
-   "mtm": 5008.25
+   "mtm": 5304.0
   },
   {
    "id": "v3-2026-12-01",
