@@ -3,7 +3,7 @@
  "openedOn": "2026-11-16",
  "strategy": "v3",
  "lot": 65,
- "asOf": "2026-12-07",
+ "asOf": "2026-12-08",
  "balance": 270000.0,
  "realized": 0.0,
  "charges": 0.0,
@@ -14,16 +14,16 @@
  "equity": 270000.0,
  "returnPct": 0.0,
  "trades": 0,
- "skipped": 3,
+ "skipped": 4,
  "lastMargin": {
-  "date": "2026-12-01",
-  "scrip": "NIFTY26D01",
-  "span": 162656.25,
+  "date": "2026-12-08",
+  "scrip": "NIFTY26D08",
+  "span": 153180.25,
   "exposure": 124786.22,
   "elm": 124786.22,
-  "total": 412228.69
+  "total": 402752.69
  },
- "room": -142228.69,
+ "room": -132752.69,
  "ledger": [
   {
    "date": "2026-11-16",
@@ -67,6 +67,17 @@
    "amount": 0.0,
    "kind": "skip",
    "text": "Skipped: insufficient funds (need ₹4,12,228.69, have ₹2,70,000.00)",
+   "balance": 270000.0
+  },
+  {
+   "date": "2026-12-08",
+   "gross": null,
+   "charges": null,
+   "fill": null,
+   "legs": null,
+   "amount": 0.0,
+   "kind": "skip",
+   "text": "Skipped: insufficient funds (need ₹4,02,752.69, have ₹2,70,000.00)",
    "balance": 270000.0
   }
  ]
