@@ -1,13 +1,13 @@
 {
  "start": "2026-11-02",
- "asOf": "2026-12-08",
+ "asOf": "2026-12-09",
  "summary": {
-  "net": -38976.73,
+  "net": -38287.73,
   "realized": -42656.25,
   "charges": 1006.98,
   "slippage": 617.5,
-  "openMtm": 5304.0,
-  "thisMonth": -3772.83,
+  "openMtm": 5993.0,
+  "thisMonth": -3083.83,
   "bestDay": {
    "date": "2026-11-06",
    "pnl": 8183.58
@@ -16,10 +16,10 @@
    "date": "2026-11-05",
    "pnl": -24358.75
   },
-  "greenDays": 6,
+  "greenDays": 7,
   "redDays": 7,
   "flatDays": 12,
-  "days": 25,
+  "days": 26,
   "backtestPerTrade": {
    "monthly": 5237.06,
    "v3": 603.77,
@@ -593,6 +593,26 @@
     "Weekly LEG-20: sold 26000 CE @ 34.25 + 25850 PE @ 28.20, CE out at 10:17, PE out at 15:15 (CE STOP), net -₹2,425.48 (NSE snapshot)",
     "Weekly v3: sold 26000 CE @ 34.25 + 25850 PE @ 28.20, both out at 10:27 (STOP), net -₹6,714.13 (NSE snapshot)"
    ]
+  },
+  {
+   "date": "2026-12-09",
+   "nifty": {
+    "close": 25963.35,
+    "chg": 28.0
+   },
+   "monthly": {
+    "event": "hold",
+    "pnl": 689.0,
+    "value": 161.35
+   },
+   "weekly": {
+    "v3": null,
+    "leg20": null
+   },
+   "total": 689.0,
+   "cum": -38287.73,
+   "open": 1,
+   "events": []
   }
  ],
  "trades": [
@@ -811,7 +831,7 @@
    "charges": null,
    "slippage": 32.5,
    "net": null,
-   "mtm": 5304.0
+   "mtm": 5993.0
   },
   {
    "id": "v3-2026-12-01",
