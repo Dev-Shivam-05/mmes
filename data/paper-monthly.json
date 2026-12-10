@@ -48,11 +48,11 @@
    "status": "open",
    "trigger": null,
    "last": {
-    "date": "2026-12-09",
-    "ce": 96.35,
-    "pe": 65.0,
-    "value": 161.35,
-    "mtm": 5797.38
+    "date": "2026-12-10",
+    "ce": 56.9,
+    "pe": 87.0,
+    "value": 143.9,
+    "mtm": 6932.14
    },
    "exit": null,
    "net": null
