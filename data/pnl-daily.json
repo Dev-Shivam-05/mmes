@@ -1,13 +1,13 @@
 {
  "start": "2026-11-02",
- "asOf": "2026-12-10",
+ "asOf": "2026-12-11",
  "summary": {
-  "net": -37153.48,
+  "net": -37221.73,
   "realized": -42656.25,
   "charges": 1006.98,
   "slippage": 617.5,
-  "openMtm": 7127.25,
-  "thisMonth": -1949.58,
+  "openMtm": 7059.0,
+  "thisMonth": -2017.83,
   "bestDay": {
    "date": "2026-11-06",
    "pnl": 8183.58
@@ -17,9 +17,9 @@
    "pnl": -24358.75
   },
   "greenDays": 8,
-  "redDays": 7,
+  "redDays": 8,
   "flatDays": 12,
-  "days": 27,
+  "days": 28,
   "backtestPerTrade": {
    "monthly": 5237.06,
    "v3": 603.77,
@@ -633,6 +633,26 @@
    "cum": -37153.48,
    "open": 1,
    "events": []
+  },
+  {
+   "date": "2026-12-11",
+   "nifty": {
+    "close": 25921.8,
+    "chg": 202.35
+   },
+   "monthly": {
+    "event": "hold",
+    "pnl": -68.25,
+    "value": 144.95
+   },
+   "weekly": {
+    "v3": null,
+    "leg20": null
+   },
+   "total": -68.25,
+   "cum": -37221.73,
+   "open": 1,
+   "events": []
   }
  ],
  "trades": [
@@ -851,7 +871,7 @@
    "charges": null,
    "slippage": 32.5,
    "net": null,
-   "mtm": 7127.25
+   "mtm": 7059.0
   },
   {
    "id": "v3-2026-12-01",
