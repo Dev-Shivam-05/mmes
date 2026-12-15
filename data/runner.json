@@ -1,8 +1,8 @@
 {
  "date": "2026-12-15",
  "where": "github",
- "status": "started",
+ "status": "failed",
  "startedAt": "2026-12-15 00:34:12",
- "updatedAt": "2026-12-15 00:34:12",
- "note": "GitHub runner started"
+ "updatedAt": "2026-12-15 12:14:50",
+ "note": "the afternoon job failed; see the workflow log"
 }
