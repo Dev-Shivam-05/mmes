@@ -3,7 +3,7 @@
  "openedOn": "2026-11-16",
  "strategy": "v3",
  "lot": 65,
- "asOf": "2026-12-14",
+ "asOf": "2026-12-15",
  "balance": 270000.0,
  "realized": 0.0,
  "charges": 0.0,
@@ -78,6 +78,17 @@
    "amount": 0.0,
    "kind": "skip",
    "text": "Skipped: insufficient funds (need ₹4,02,752.69, have ₹2,70,000.00)",
+   "balance": 270000.0
+  },
+  {
+   "date": "2026-12-15",
+   "gross": null,
+   "charges": null,
+   "fill": null,
+   "legs": null,
+   "amount": 0.0,
+   "kind": "none",
+   "text": "No trade: no NIFTY index close at 09:25",
    "balance": 270000.0
   }
  ]

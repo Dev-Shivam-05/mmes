@@ -255,9 +255,55 @@
     "total": 402752.69,
     "at": "2026-12-08 09:26:50"
    }
+  },
+  {
+   "date": "2026-12-15",
+   "strategy": "leg20",
+   "source": "NSE snapshot",
+   "spot": null,
+   "W": null,
+   "ceK": null,
+   "peK": null,
+   "ceIn": null,
+   "peIn": null,
+   "ceOut": null,
+   "peOut": null,
+   "ceExit": null,
+   "peExit": null,
+   "why": "SKIP: no NIFTY index close at 09:25",
+   "pts": null,
+   "charges": null,
+   "net": null,
+   "slip": null,
+   "est": 180,
+   "minutes": 181
+  },
+  {
+   "date": "2026-12-15",
+   "strategy": "v3",
+   "source": "NSE snapshot",
+   "spot": null,
+   "W": null,
+   "ceK": null,
+   "peK": null,
+   "ceIn": null,
+   "peIn": null,
+   "ceOut": null,
+   "peOut": null,
+   "ceExit": null,
+   "peExit": null,
+   "why": "SKIP: no NIFTY index close at 09:25",
+   "pts": null,
+   "charges": null,
+   "net": null,
+   "slip": null,
+   "est": 180,
+   "minutes": 181,
+   "ba": null,
+   "margin": null
   }
  ],
- "note": "Paper trades from NSE's live option chain, one snapshot a minute (minute close = the hh:mm:50 snapshot). 4 expiry day(s), latest 2026-12-08.",
+ "note": "Paper trades from NSE's live option chain, one snapshot a minute (minute close = the hh:mm:50 snapshot). 5 expiry day(s), latest 2026-12-15.",
  "intraday": {
   "2026-11-17": {
    "t": [

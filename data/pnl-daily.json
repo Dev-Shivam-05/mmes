@@ -1,6 +1,6 @@
 {
  "start": "2026-11-02",
- "asOf": "2026-12-14",
+ "asOf": "2026-12-15",
  "summary": {
   "net": -35339.98,
   "realized": -42656.25,
@@ -18,8 +18,8 @@
   },
   "greenDays": 9,
   "redDays": 8,
-  "flatDays": 12,
-  "days": 29,
+  "flatDays": 13,
+  "days": 30,
   "backtestPerTrade": {
    "monthly": 5237.06,
    "v3": 603.77,
@@ -673,6 +673,36 @@
    "cum": -35339.98,
    "open": 1,
    "events": []
+  },
+  {
+   "date": "2026-12-15",
+   "nifty": {
+    "close": null,
+    "chg": null
+   },
+   "monthly": {
+    "event": "hold",
+    "pnl": 0.0,
+    "value": null
+   },
+   "weekly": {
+    "v3": {
+     "pnl": 0.0,
+     "event": "skip"
+    },
+    "leg20": {
+     "pnl": 0.0,
+     "event": "skip"
+    }
+   },
+   "total": 0.0,
+   "cum": -35339.98,
+   "open": 1,
+   "events": [
+    "Weekly LEG-20: no trade (SKIP: no NIFTY index close at 09:25)",
+    "Weekly v3: no trade (SKIP: no NIFTY index close at 09:25)",
+    "Monthly: no bhavcopy for this day yet; its MTM change lands with the next daily job"
+   ]
   }
  ],
  "trades": [
