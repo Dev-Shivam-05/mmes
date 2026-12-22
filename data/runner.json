@@ -1,8 +1,8 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-22",
  "where": "github",
- "status": "done",
- "startedAt": "2026-12-15 12:15:15",
- "updatedAt": "2026-12-15 15:15:50",
- "note": "v3: SKIP: no NIFTY index close at 09:25; 181 of 361 snapshots, 180 carried forward"
+ "status": "started",
+ "startedAt": "2026-12-22 06:40:56",
+ "updatedAt": "2026-12-22 06:40:56",
+ "note": "GitHub runner started"
 }
