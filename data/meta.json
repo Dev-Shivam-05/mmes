@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-24T14:01:42Z",
- "updatedAt": "2026-12-24T14:01:42Z",
+ "generatedAt": "2026-12-24T16:02:05Z",
+ "updatedAt": "2026-12-24T16:02:05Z",
  "bhavLatest": "2026-12-23",
- "stale": false,
- "staleSince": null,
+ "stale": true,
+ "staleSince": "2026-12-24",
  "weeklyRange": [
   "2024-01-04",
   "2026-09-22"
