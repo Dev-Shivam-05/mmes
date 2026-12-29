@@ -875,8 +875,8 @@
   {
    "date": "2026-12-29",
    "nifty": {
-    "close": null,
-    "chg": null
+    "close": 25274.85,
+    "chg": -115.8
    },
    "monthly": {
     "event": "hold",
