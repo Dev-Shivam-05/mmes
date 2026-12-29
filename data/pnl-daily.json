@@ -2,12 +2,12 @@
  "start": "2026-11-02",
  "asOf": "2026-12-29",
  "summary": {
-  "net": -36029.04,
-  "realized": -49471.5,
-  "charges": 1426.29,
-  "slippage": 877.5,
-  "openMtm": 15746.25,
-  "thisMonth": -825.14,
+  "net": -35479.0,
+  "realized": -33016.75,
+  "charges": 1552.25,
+  "slippage": 910.0,
+  "openMtm": 0.0,
+  "thisMonth": -275.1,
   "bestDay": {
    "date": "2026-11-06",
    "pnl": 8183.58
@@ -879,8 +879,8 @@
     "chg": -115.8
    },
    "monthly": {
-    "event": "hold",
-    "pnl": 0.0,
+    "event": "exit",
+    "pnl": 550.04,
     "value": null
    },
    "weekly": {
@@ -893,13 +893,13 @@
      "event": "stop"
     }
    },
-   "total": -3959.45,
-   "cum": -36029.04,
-   "open": 1,
+   "total": -3409.41,
+   "cum": -35479.0,
+   "open": 0,
    "events": [
+    "Monthly: bought back at the expiry close: CE @ 0.10 + PE @ 0.30; charges 125.96; trade net +₹16,263.79",
     "Weekly LEG-20: sold 25350 CE @ 36.40 + 25250 PE @ 34.65, CE out at 09:32, PE out at 12:23 (BOTH STOP), net -₹3,187.64 (NSE snapshot)",
-    "Weekly v3: sold 25350 CE @ 36.40 + 25250 PE @ 34.65, both out at 15:15 (SQ1515), net -₹771.81 (NSE snapshot)",
-    "Monthly: no bhavcopy for this day yet; its MTM change lands with the next daily job"
+    "Weekly v3: sold 25350 CE @ 36.40 + 25250 PE @ 34.65, both out at 15:15 (SQ1515), net -₹771.81 (NSE snapshot)"
    ]
   }
  ],
@@ -1094,32 +1094,32 @@
    "id": "monthly-2026-12",
    "strategy": "monthly",
    "entry": "2026-12-01",
-   "exit": null,
-   "status": "open",
+   "exit": "2026-12-29",
+   "status": "closed",
    "source": "NSE bhavcopy close",
    "legs": [
     {
      "contract": "NIFTY 29 Dec 2026 26700 CE",
      "qty": 65,
      "sell": 155.5,
-     "buy": null,
-     "pnl": null,
-     "charges": null
+     "buy": 0.1,
+     "pnl": 10101.0,
+     "charges": 66.55
     },
     {
      "contract": "NIFTY 29 Dec 2026 25100 PE",
      "qty": 65,
      "sell": 98.05,
-     "buy": null,
-     "pnl": null,
-     "charges": null
+     "buy": 0.3,
+     "pnl": 6353.75,
+     "charges": 59.41
     }
    ],
-   "realized": null,
-   "charges": null,
-   "slippage": 32.5,
-   "net": null,
-   "mtm": 15746.25
+   "realized": 16454.75,
+   "charges": 125.96,
+   "slippage": 65.0,
+   "net": 16263.79,
+   "mtm": null
   },
   {
    "id": "v3-2026-12-01",
