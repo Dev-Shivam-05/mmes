@@ -1,6 +1,6 @@
 {
  "start": "2026-11-02",
- "asOf": "2026-12-29",
+ "asOf": "2026-12-30",
  "summary": {
   "net": -35479.0,
   "realized": -33016.75,
@@ -18,8 +18,8 @@
   },
   "greenDays": 14,
   "redDays": 13,
-  "flatDays": 12,
-  "days": 39,
+  "flatDays": 13,
+  "days": 40,
   "backtestPerTrade": {
    "monthly": 5237.06,
    "v3": 603.77,
@@ -900,6 +900,28 @@
     "Monthly: bought back at the expiry close: CE @ 0.10 + PE @ 0.30; charges 125.96; trade net +₹16,263.79",
     "Weekly LEG-20: sold 25350 CE @ 36.40 + 25250 PE @ 34.65, CE out at 09:32, PE out at 12:23 (BOTH STOP), net -₹3,187.64 (NSE snapshot)",
     "Weekly v3: sold 25350 CE @ 36.40 + 25250 PE @ 34.65, both out at 15:15 (SQ1515), net -₹771.81 (NSE snapshot)"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "nifty": {
+    "close": 25078.65,
+    "chg": -196.2
+   },
+   "monthly": {
+    "event": "none",
+    "pnl": 0.0,
+    "value": null
+   },
+   "weekly": {
+    "v3": null,
+    "leg20": null
+   },
+   "total": 0.0,
+   "cum": -35479.0,
+   "open": 0,
+   "events": [
+    "No position"
    ]
   }
  ],
