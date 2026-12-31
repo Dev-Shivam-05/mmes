@@ -1,6 +1,6 @@
 {
  "start": "2026-11-02",
- "asOf": "2026-12-30",
+ "asOf": "2026-12-31",
  "summary": {
   "net": -35479.0,
   "realized": -33016.75,
@@ -18,8 +18,8 @@
   },
   "greenDays": 14,
   "redDays": 13,
-  "flatDays": 13,
-  "days": 40,
+  "flatDays": 14,
+  "days": 41,
   "backtestPerTrade": {
    "monthly": 5237.06,
    "v3": 603.77,
@@ -907,6 +907,28 @@
    "nifty": {
     "close": 25078.65,
     "chg": -196.2
+   },
+   "monthly": {
+    "event": "none",
+    "pnl": 0.0,
+    "value": null
+   },
+   "weekly": {
+    "v3": null,
+    "leg20": null
+   },
+   "total": 0.0,
+   "cum": -35479.0,
+   "open": 0,
+   "events": [
+    "No position"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "nifty": {
+    "close": 25309.9,
+    "chg": 231.25
    },
    "monthly": {
     "event": "none",
