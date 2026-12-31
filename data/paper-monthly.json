@@ -61,6 +61,24 @@
     "why": "EXPIRY"
    },
    "net": 16263.79
+  },
+  {
+   "month": "2027-01",
+   "entry": "2027-01-01",
+   "expiry": "2027-01-25",
+   "spot": null,
+   "W": null,
+   "ceK": null,
+   "peK": null,
+   "ceIn": null,
+   "peIn": null,
+   "credit": null,
+   "stopAt": null,
+   "status": "waiting",
+   "trigger": null,
+   "last": null,
+   "exit": null,
+   "net": null
   }
  ]
 }
