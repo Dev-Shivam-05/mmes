@@ -1,13 +1,13 @@
 {
  "start": "2026-11-02",
- "asOf": "2026-12-31",
+ "asOf": "2027-01-01",
  "summary": {
-  "net": -35479.0,
+  "net": -35511.5,
   "realized": -33016.75,
   "charges": 1552.25,
-  "slippage": 910.0,
+  "slippage": 942.5,
   "openMtm": 0.0,
-  "thisMonth": -275.1,
+  "thisMonth": -32.5,
   "bestDay": {
    "date": "2026-11-06",
    "pnl": 8183.58
@@ -17,9 +17,9 @@
    "pnl": -24358.75
   },
   "greenDays": 14,
-  "redDays": 13,
+  "redDays": 14,
   "flatDays": 14,
-  "days": 41,
+  "days": 42,
   "backtestPerTrade": {
    "monthly": 5237.06,
    "v3": 603.77,
@@ -945,6 +945,28 @@
    "events": [
     "No position"
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "nifty": {
+    "close": 25275.5,
+    "chg": -34.4
+   },
+   "monthly": {
+    "event": "entry",
+    "pnl": -32.5,
+    "value": 199.3
+   },
+   "weekly": {
+    "v3": null,
+    "leg20": null
+   },
+   "total": -32.5,
+   "cum": -35511.5,
+   "open": 1,
+   "events": [
+    "Monthly: sold NIFTY 25 Jan 2027 25900 CE @ 111.90 + NIFTY 25 Jan 2027 24650 PE @ 87.40, credit 199.30, stop at CE + PE 398.60"
+   ]
   }
  ],
  "trades": [
@@ -1381,6 +1403,37 @@
    "slippage": 65.0,
    "net": -771.81,
    "mtm": null
+  },
+  {
+   "id": "monthly-2027-01",
+   "strategy": "monthly",
+   "entry": "2027-01-01",
+   "exit": null,
+   "status": "open",
+   "source": "NSE bhavcopy close",
+   "legs": [
+    {
+     "contract": "NIFTY 25 Jan 2027 25900 CE",
+     "qty": 65,
+     "sell": 111.9,
+     "buy": null,
+     "pnl": null,
+     "charges": null
+    },
+    {
+     "contract": "NIFTY 25 Jan 2027 24650 PE",
+     "qty": 65,
+     "sell": 87.4,
+     "buy": null,
+     "pnl": null,
+     "charges": null
+    }
+   ],
+   "realized": null,
+   "charges": null,
+   "slippage": 32.5,
+   "net": null,
+   "mtm": 0.0
   }
  ],
  "intraday": {
